@@ -18,6 +18,8 @@ It is a basic IoT project where you are going to design and program the circuit 
 
 ![](https://github.com/luiper79/cs-490-5-Iotrobotics/blob/master/ICP1/Documentation/images5.jpg)
 
+![](https://github.com/luiper79/cs-490-5-Iotrobotics/blob/master/ICP1/Documentation/image6.jpg)
+
 # **6)Parameters.-**<br/>
 # **7)Evaluation.-**<br/>
 
