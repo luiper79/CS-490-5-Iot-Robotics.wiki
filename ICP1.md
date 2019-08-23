@@ -1,6 +1,8 @@
 # **Welcome to the cs-490-5-Iotrobotics wiki!**<br/>
 # **1)Introduction.-**<br/>
+
 For this project our group was conform of 3 students(Luis Usseglio, Kavin Arumugan, and Tonderia Kambarami). The project was a basic IoT project to control spaceship / Fire alarm by the blinks of LED’s.
+
 # **2)Objectives.-**<br/>
 It is a basic IoT project where you are going to design and program the circuit as follows:<br/>
 •	Three LED’s <br/>
@@ -14,9 +16,6 @@ It is a basic IoT project where you are going to design and program the circuit 
 # **4)Workflow.-**<br/>
 # **5)Circuit Diagram.-**<br/>
 
-![](https://github.com/luiper79/cs-490-5-Iotrobotics/blob/master/ICP1/Documentation/image5.jpeg)
-
-![](https://github.com/luiper79/cs-490-5-Iotrobotics/blob/master/ICP1/Documentation/image6.jpeg)
 
 # **6)Parameters.-**<br/>
 # **7)Evaluation.-**<br/>
