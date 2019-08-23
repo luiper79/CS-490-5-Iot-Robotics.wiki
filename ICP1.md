@@ -4,6 +4,11 @@
 # **3)Approaches/Methods.-**<br/>
 # **4)Workflow.-**<br/>
 # **5)Circuit Diagram.-**<br/>
+
+![](https://github.com/luiper79/cs-490-5-Iotrobotics/blob/master/ICP1/Documentation/image5.jpeg)
+
+![](https://github.com/luiper79/cs-490-5-Iotrobotics/blob/master/ICP1/Documentation/image6.jpeg)
+
 # **6)Parameters.-**<br/>
 # **7)Evaluation.-**<br/>
 
