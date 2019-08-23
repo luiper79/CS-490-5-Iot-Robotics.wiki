@@ -2,7 +2,7 @@
 # **1)Introduction.-**<br/>
 For this project our group was conform of 3 students(Luis Usseglio, Kavin Arumugan, and Tonderia Kambarami). The project was a basic IoT project to control spaceship / Fire alarm by the blinks of LED’s.
 # **2)Objectives.-**<br/>
-•	It is a basic IoT project where you are going to design and program the circuit as follows:<br/>
+It is a basic IoT project where you are going to design and program the circuit as follows:<br/>
 •	Three LED’s <br/>
 •	Green LED on<br/>
 •	Button press<br/>
