@@ -1,6 +1,14 @@
 # **Welcome to the cs-490-5-Iotrobotics wiki!**<br/>
 # **1)Introduction.-**<br/>
 # **2)Objectives.-**<br/>
+•	It is a basic IoT project where you are going to design and program the circuit as follows:<br/>
+•	Three LED’s <br/>
+•	Green LED on<br/>
+•	Button press<br/>
+•	Two other LED’s starts blinking<br/>
+•	Change the delay and compare the difference<br/>
+•	Report it to your TA.<br/>
+
 # **3)Approaches/Methods.-**<br/>
 # **4)Workflow.-**<br/>
 # **5)Circuit Diagram.-**<br/>
