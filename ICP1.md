@@ -33,11 +33,7 @@ It is a basic IoT project where you are going to design and program the circuit 
 
 # **Project Video:**<br/>
 
-![Watch the video](https://vimeo.com/355668012)
-
-![](https://github.com/luiper79/cs-490-5-Iotrobotics/blob/master/ICP1/Documentation/Video.MOV)
-
-[![Alt text](https://img.vimeo.com/vi/VID/0.jpg)](https://vimeo.com/355668012)
+[![Link for Video Project](https://img.vimeo.com/vi/VID/0.jpg)](https://vimeo.com/355668012)
 
 # **8)Conclusion.-**<br/>
 
