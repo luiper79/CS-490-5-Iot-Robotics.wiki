@@ -31,11 +31,9 @@ It is a basic IoT project where you are going to design and program the circuit 
 
 ![](https://github.com/luiper79/cs-490-5-Iotrobotics/blob/master/ICP1/Documentation/image4.jpeg)
 
-* **## **Project Video<br/>
-
-![](https://github.com/luiper79/cs-490-5-Iotrobotics/blob/master/ICP1/Documentation/Video.MOV)
-
 # **- Project Video:**<br/>
+
+[![Watch the video](https://github.com/luiper79/cs-490-5-Iotrobotics/blob/master/ICP1/Documentation/Video.MOV)
 
 
 # **8)Conclusion.-**<br/>
