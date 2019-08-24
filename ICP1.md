@@ -13,10 +13,10 @@ It is a basic IoT project where you are going to design and program the circuit 
 •	Report it to your TA.<br/>
 
 # **3)Approaches/Methods.-**<br/>
-We used a bread board to connect the 3 LEDs and switch to the Arduino, all 4 components required resistors to adjust the amps from the 5V power source ( 270 Ohm resistors for the LEDs, and 10 KOhm resistors for the switch). Images of our set up and how we connect it to the Arduino can be found below.
+We used a bread board to connect the 3 LEDs and switch to the Arduino, all 4 components required resistors to adjust the amps from the 5V power source ( 270 Ohm resistors for the LEDs, and 10 KOhm resistors for the switch). 
 
 # **4)Workflow.-**<br/>
-We then used the Arduino IDE to code the logic for the LEDs. Altering the source code provided to us for this ICP. During the LOW (Off) switch state we set all the LEDs to a HIGH (on). Then once the switch state is changed to HIGH (on) we toggle through each of light on then off using delays and the digitalWrite method native to Arduino. We use the goto method to loop this process indefinitely. The snippet of code can be found below.
+We then used the Arduino IDE to code the logic for the LEDs. Altering the source code provided to us for this ICP. During the LOW (Off) switch state we set all the LEDs to a HIGH (on). Then once the switch state is changed to HIGH (on) we toggle through each of light on then off using delays and the digitalWrite method native to Arduino. We use the goto method to loop this process indefinitely. 
 
 # **5)Circuit Diagram.-**<br/>
 
@@ -27,8 +27,11 @@ We then used the Arduino IDE to code the logic for the LEDs. Altering the source
 # **6)Parameters.-**<br/>
 None.
 # **7)Evaluation.-**<br/>
+The snippet of the code can be found below.
 
 ![](https://github.com/luiper79/cs-490-5-Iotrobotics/blob/master/ICP1/Documentation/SourceCode.png)
+
+Images of our set up and how we connect it to the Arduino can be found below.<br/><br/>
 
 ![](https://github.com/luiper79/cs-490-5-Iotrobotics/blob/master/ICP1/Documentation/image1.jpeg)
 
