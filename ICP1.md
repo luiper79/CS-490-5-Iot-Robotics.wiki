@@ -33,7 +33,9 @@ It is a basic IoT project where you are going to design and program the circuit 
 
 # **Project Video:**<br/>
 
-[![Watch the video](https://https://vimeo.com/355668012)]
+![Watch the video](https://https://vimeo.com/355668012)
+
+
 
 
 # **8)Conclusion.-**<br/>
