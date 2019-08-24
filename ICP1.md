@@ -31,7 +31,7 @@ None.
 
 ![](https://github.com/luiper79/cs-490-5-Iotrobotics/blob/master/ICP1/Documentation/SourceCode.png)
 
-<br/>**Images of our set up and how we connect the Arduino board and the breadboard with the resistors and switcher can be found below.**<br/><br/>
+<br/>**Images of our set up and how we connected the Arduino board and the breadboard with the resistors and switcher can be found below.**<br/><br/>
 
 ![](https://github.com/luiper79/cs-490-5-Iotrobotics/blob/master/ICP1/Documentation/image1.jpeg)
 
