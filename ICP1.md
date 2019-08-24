@@ -13,7 +13,11 @@ It is a basic IoT project where you are going to design and program the circuit 
 •	Report it to your TA.<br/>
 
 # **3)Approaches/Methods.-**<br/>
+We used a bread board to connect the 3 LEDs and switch to the Arduino, all 4 components required resistors to adjust the amps from the 5V power source ( 270 Ohm resistors for the LEDs, and 10 KOhm resistors for the switch). Images of our set up and how we connect it to the Arduino can be found below.
+
 # **4)Workflow.-**<br/>
+We then used the Arduino IDE to code the logic for the LEDs. Altering the source code provided to us for this ICP. During the LOW (Off) switch state we set all the LEDs to a HIGH (on). Then once the switch state is changed to HIGH (on) we toggle through each of light on then off using delays and the digitalWrite method native to Arduino. We use the goto method to loop this process indefinitely. The snippet of code can be found below.
+
 # **5)Circuit Diagram.-**<br/>
 
 ![](https://github.com/luiper79/cs-490-5-Iotrobotics/blob/master/ICP1/Documentation/images5.jpg)
@@ -36,5 +40,7 @@ It is a basic IoT project where you are going to design and program the circuit 
 [![Link for Video Project](https://img.vimeo.com/vi/VID/0.jpg)](https://vimeo.com/355668012)
 
 # **8)Conclusion.-**<br/>
+
+This ICP was very straight forward, and was more about familiarizing ourselves with the Arduino interface, the bread board and components, as well as the logic involved in manipulating the ICPs. If i were to change something with the ICP, it would be in the code, i would replace to goto statement with another method (goto is bad programming practice and was only used in this situation for its simplicity). I would also try and improve upon the logic so that the switch can start and stop the traffic light signal, however that would require changing the basic structure of the provided code and is beyond the scope of this exercise.
 
 
