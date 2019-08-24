@@ -27,6 +27,8 @@ We then used the Arduino IDE to code the logic for the LEDs. Altering the source
 # **6)Parameters.-**<br/>
 # **7)Evaluation.-**<br/>
 
+![](https://github.com/luiper79/cs-490-5-Iotrobotics/blob/master/ICP1/Documentation/SourceCode.png)
+
 ![](https://github.com/luiper79/cs-490-5-Iotrobotics/blob/master/ICP1/Documentation/image1.jpeg)
 
 
