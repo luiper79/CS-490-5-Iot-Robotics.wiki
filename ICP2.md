@@ -34,9 +34,9 @@
 
 9<img src="https://github.com/luiper79/cs-490-5-Iotrobotics/blob/master/ICP2/Documentation/9.jpg" width="1700" height="500">
 
-10<img src="https://github.com/luiper79/cs-490-5-Iotrobotics/blob/master/ICP2/Documentation/10.jpg" width="1700" height="500">
+10<img src="https://github.com/luiper79/cs-490-5-Iotrobotics/blob/master/ICP2/Documentation/101.jpg" width="1700" height="500">
 
-11<img src="https://github.com/luiper79/cs-490-5-Iotrobotics/blob/master/ICP2/Documentation/11.jpg" width="1700" height="500">
+11<img src="https://github.com/luiper79/cs-490-5-Iotrobotics/blob/master/ICP2/Documentation/111.jpg" width="1700" height="500">
 
 # **Project Video:**<br/>
 
