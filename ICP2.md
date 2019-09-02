@@ -14,7 +14,15 @@
 # **6)Parameters.-**<br/>
 
 # **7)Evaluation.-**<br/>
-![](https://github.com/luiper79/cs-490-5-Iotrobotics/blob/master/ICP2/Documentation/20190901_185331.jpg=250x250)
+
+<img src="https://github.com/luiper79/cs-490-5-Iotrobotics/blob/master/ICP2/Documentation/20190901_185328_HDR.jpg" width="600" height="620">
+
+<img src="https://github.com/luiper79/cs-490-5-Iotrobotics/blob/master/ICP2/Documentation/20190901_185331.jpg" width="600" height="620">
+
+<img src="" width="600" height="620">
+
+<img src="" width="600" height="620">
+
 # **Project Video:**<br/>
 
 # **8)Conclusion.-**<br/>
