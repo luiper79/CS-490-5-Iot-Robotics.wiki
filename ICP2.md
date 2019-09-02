@@ -4,7 +4,14 @@
 
 # **2)Objectives.-**<br/>
   These project consisted of three parts and a bonus part as follow below:
-CP / ICE Part 1•Create a heartbeat module•Which can display heartbeats on LCD•Change the delay between heartbeats and compare the results. ICP / ICE Part 2:•Connect Wifi Module•Which is able to transmit the data to cloud•Using ThingSpeak API key, try to fetch the sensor data•Using ThingSpeak visualize the data
+  Part 1:
+   •Create a heartbeat module•Which can display heartbeats on LCD
+   •Change the delay between heartbeats and compare the results. 
+  Part 2:
+   •Connect Wifi Module
+   •Which is able to transmit the data to cloud
+   •Using ThingSpeak API key, try to fetch the sensor data
+   •Using ThingSpeak visualize the data
 
 # **3)Approaches/Methods.-**<br/>
 
