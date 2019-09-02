@@ -22,6 +22,8 @@
 # **3)Approaches/Methods.-**<br/>
 For this project, we jump from simple things to more advanced things. For the first project, we had to connect a three-light circuit to the Arduino, and for this second project, we had to connect the Arduino to an LCD, wifi connection, pulse sensor, and load the readings in ThingSpeak for comparison. We had to connect all the components with the Arduino and with the Breadboard. For the Wi-Fi, we made a connection to the Arduino on the 3.3 volt pin. For the rest of the components, we used the 5 volt pin. We had to download and install a new library to work with the LCD. Our connections are shown in the circuit diagram. In the code, we added the LCD library and made two extra connections for the lights if the heartbeat changes to more than 170 or less than 100. These changes are shown in our code which is attached in to the source code in the repository.
 
+![Source Code Link](https://github.com/luiper79/cs-490-5-Iotrobotics/blob/master/ICP2/SourceCode/ICP2_SourceCode.txt)
+
 # **4)Workflow.-**<br/>
 For this project, we divided the team into two groups of two. One group was in charge of the LCD connections and the other for the Wi-Fi and pulse sensor. Later, we all worked together on the code to run the device and connections.
 
