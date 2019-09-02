@@ -3,15 +3,16 @@
   For this project our group was conform of 4 students(Luis Usseglio, Tonderia Kambarami, John Purk, and Bader Reed). The project was a IoT Heart Beat Monitoring over Internet using Arduino, LCD screen, pulse sensor and ThingSpeak website to upload and compare our results.
 
 # **2)Objectives.-**<br/>
-  These project consisted of three parts and a bonus part as follow below:
-  Part 1:
-   •Create a heartbeat module•Which can display heartbeats on LCD
-   •Change the delay between heartbeats and compare the results. 
-  Part 2:
-   •Connect Wifi Module
-   •Which is able to transmit the data to cloud
-   •Using ThingSpeak API key, try to fetch the sensor data
-   •Using ThingSpeak visualize the data
+  These project consisted of three parts and a bonus part as follow below:<br/>
+  Part 1:<br/>
+   •Create a heartbeat module<br/>
+   •Which can display heartbeats on LCD<br/>
+   •Change the delay between heartbeats and compare the results.<br/> 
+  Part 2:<br/>
+   •Connect Wifi Module<br/>
+   •Which is able to transmit the data to cloud.<br/>
+   •Using ThingSpeak API key, try to fetch the sensor data.<br/>
+   •Using ThingSpeak visualize the data.<br/>
 
 # **3)Approaches/Methods.-**<br/>
 
