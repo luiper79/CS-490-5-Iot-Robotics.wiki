@@ -31,7 +31,7 @@
 <img src="https://github.com/luiper79/cs-490-5-Iotrobotics/blob/master/ICP2/Documentation/Diagram.png" width="1700" height="500">
 
 # **6)Parameters.-**<br/>
-
+None.
 # **7)Evaluation.-**<br/>
 
 1<img src="https://github.com/luiper79/cs-490-5-Iotrobotics/blob/master/ICP2/Documentation/1.jpg" width="1700" height="500">
@@ -63,4 +63,4 @@
 [![ Link for Video # 2 Project 2](https://img.vimeo.com/vi/VID/0.jpg)](https://vimeo.com/357147561)
 
 # **8)Conclusion.-**<br/>
-
+This was the second project for this semester, and we went from basics things from first project to more advance things
