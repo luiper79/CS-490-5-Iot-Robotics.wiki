@@ -26,7 +26,7 @@
 
 <img src="https://github.com/luiper79/cs-490-5-Iotrobotics/blob/master/ICP2/Documentation/20190901_185355.jpg" width="1700" height="500">
 
-<img src="https://github.com/luiper79/cs-490-5-Iotrobotics/blob/master/ICP2/Documentation/20190901_185358.jpg" width="600" height="620">
+<img src="https://github.com/luiper79/cs-490-5-Iotrobotics/blob/master/ICP2/Documentation/20190901_185358.jpg" width="1700" height="500">
 
 <img src="https://github.com/luiper79/cs-490-5-Iotrobotics/blob/master/ICP2/Documentation/20190901_185405.jpg" width="600" height="620">
 
