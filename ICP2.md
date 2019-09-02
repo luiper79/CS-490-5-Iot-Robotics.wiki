@@ -5,8 +5,8 @@
 # **2)Objectives.-**<br/>
   These project consisted of three parts and a bonus part as follow below:<br/>
   ### Part 1:<br/>
-   •Create a heartbeat module<br/>
-   •Which can display heartbeats on LCD<br/>
+   •Create a heartbeat module.<br/>
+   •Which can display heartbeats on LCD.<br/>
    •Change the delay between heartbeats and compare the results.<br/> 
   ### Part 2:<br/>
    •Connect Wifi Module<br/>
