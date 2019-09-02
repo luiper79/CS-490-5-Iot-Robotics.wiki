@@ -4,15 +4,23 @@
 
 # **2)Objectives.-**<br/>
   These project consisted of three parts and a bonus part as follow below:<br/>
-  Part 1:<br/>
+  ### Part 1:<br/>
    •Create a heartbeat module<br/>
    •Which can display heartbeats on LCD<br/>
    •Change the delay between heartbeats and compare the results.<br/> 
-  Part 2:<br/>
+  ### Part 2:<br/>
    •Connect Wifi Module<br/>
    •Which is able to transmit the data to cloud.<br/>
    •Using ThingSpeak API key, try to fetch the sensor data.<br/>
    •Using ThingSpeak visualize the data.<br/>
+  ### Part 3:<br/>
+   •Integrate project 1 with the current.<br/>
+   •If the heartbeat goes above 170 red led should blink.<br/>
+   •If it drops below 100 green light should blink.<br/>
+   •Put three push buttons for reset, turn off and turn on the LCD.<br/>
+  ### ICP Bonus Points:<br/>
+   •When there is no finger on the pulse sensor the reading should be reset to zero. For example if the BPM drops below 50 or boosts above 300 the BPM rate should be reset to zero or you can make your own scenario according to your feasibility. 
+   
 
 # **3)Approaches/Methods.-**<br/>
 
