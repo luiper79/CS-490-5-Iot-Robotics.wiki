@@ -64,4 +64,4 @@ None.
 [![ Link for Video # 2 Project 2](https://img.vimeo.com/vi/VID/0.jpg)](https://vimeo.com/357147561)
 
 # **8)Conclusion.-**<br/>
-This was the second project for this semester, and we went from basics things from first project to more advance things
+In conclusion, I had a lot of fun in this project. We had many challenges but in the end we managed to make all the parts work and we were able to finish all the objectives of the project. All results are shown in the videos, code, and in the photos that were attached to the ICP2 wiki.
