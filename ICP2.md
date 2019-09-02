@@ -16,25 +16,25 @@
 
 # **7)Evaluation.-**<br/>
 
-<img src="https://github.com/luiper79/cs-490-5-Iotrobotics/blob/master/ICP2/Documentation/20190901_185328_HDR.jpg" width="1700" height="500">
+1<img src="https://github.com/luiper79/cs-490-5-Iotrobotics/blob/master/ICP2/Documentation/20190901_185328_HDR.jpg" width="1700" height="500">
 
-<img src="https://github.com/luiper79/cs-490-5-Iotrobotics/blob/master/ICP2/Documentation/20190901_185336.jpg" width="1700" height="500">
+2<img src="https://github.com/luiper79/cs-490-5-Iotrobotics/blob/master/ICP2/Documentation/20190901_185336.jpg" width="1700" height="500">
 
-<img src="https://github.com/luiper79/cs-490-5-Iotrobotics/blob/master/ICP2/Documentation/20190901_185338.jpg" width="1700" height="500">
+3<img src="https://github.com/luiper79/cs-490-5-Iotrobotics/blob/master/ICP2/Documentation/20190901_185338.jpg" width="1700" height="500">
 
-<img src="https://github.com/luiper79/cs-490-5-Iotrobotics/blob/master/ICP2/Documentation/20190901_185348.jpg" width="1700" height="500">
+4<img src="https://github.com/luiper79/cs-490-5-Iotrobotics/blob/master/ICP2/Documentation/20190901_185348.jpg" width="1700" height="500">
 
-<img src="https://github.com/luiper79/cs-490-5-Iotrobotics/blob/master/ICP2/Documentation/20190901_185355.jpg" width="1700" height="500">
+5<img src="https://github.com/luiper79/cs-490-5-Iotrobotics/blob/master/ICP2/Documentation/20190901_185355.jpg" width="1700" height="500">
 
-<img src="https://github.com/luiper79/cs-490-5-Iotrobotics/blob/master/ICP2/Documentation/20190901_185358.jpg" width="1700" height="500">
+6<img src="https://github.com/luiper79/cs-490-5-Iotrobotics/blob/master/ICP2/Documentation/20190901_185358.jpg" width="1700" height="500">
 
-<img src="https://github.com/luiper79/cs-490-5-Iotrobotics/blob/master/ICP2/Documentation/20190901_185405.jpg" width="600" height="620">
+7<img src="https://github.com/luiper79/cs-490-5-Iotrobotics/blob/master/ICP2/Documentation/20190901_185405.jpg" width="600" height="620">
 
-<img src="https://github.com/luiper79/cs-490-5-Iotrobotics/blob/master/ICP2/Documentation/20190901_185416.jpg" width="600" height="620">
+8<img src="https://github.com/luiper79/cs-490-5-Iotrobotics/blob/master/ICP2/Documentation/20190901_185416.jpg" width="600" height="620">
 
-<img src="https://github.com/luiper79/cs-490-5-Iotrobotics/blob/master/ICP2/Documentation/20190901_185421.jpg" width="600" height="620">
+9<img src="https://github.com/luiper79/cs-490-5-Iotrobotics/blob/master/ICP2/Documentation/20190901_185421.jpg" width="600" height="620">
 
-<img src="https://github.com/luiper79/cs-490-5-Iotrobotics/blob/master/ICP2/Documentation/20190901_185431.jpg" width="600" height="620">
+10<img src="https://github.com/luiper79/cs-490-5-Iotrobotics/blob/master/ICP2/Documentation/20190901_185431.jpg" width="600" height="620">
 
 # **Project Video:**<br/>
 
