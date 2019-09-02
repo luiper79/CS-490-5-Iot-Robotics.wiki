@@ -9,7 +9,7 @@
    •Which can display heartbeats on LCD.<br/>
    •Change the delay between heartbeats and compare the results.<br/> 
   ### Part 2:<br/>
-   •Connect Wifi Module<br/>
+   •Connect Wifi Module.<br/>
    •Which is able to transmit the data to cloud.<br/>
    •Using ThingSpeak API key, try to fetch the sensor data.<br/>
    •Using ThingSpeak visualize the data.<br/>
