@@ -30,7 +30,7 @@
 
 7<img src="https://github.com/luiper79/cs-490-5-Iotrobotics/blob/master/ICP2/Documentation/7.jpg" width="600" height="620">
 
-8<<img src="https://github.com/luiper79/cs-490-5-Iotrobotics/blob/master/ICP2/Documentation/8.jpg" width="600" height="620">
+8<img src="https://github.com/luiper79/cs-490-5-Iotrobotics/blob/master/ICP2/Documentation/8.jpg" width="600" height="620">
 
 9<img src="https://github.com/luiper79/cs-490-5-Iotrobotics/blob/master/ICP2/Documentation/9.jpg" width="1700" height="500">
 
