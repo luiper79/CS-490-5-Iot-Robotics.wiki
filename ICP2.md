@@ -40,11 +40,10 @@
 
 # **Project Video:**<br/>
 
-[![ Link for Video Project 2](https://img.vimeo.com/vi/VID/0.jpg)](https://vimeo.com/355668012)
+[![ Link for Video Project 2](https://img.vimeo.com/vi/VID/0.jpg)](https://vimeo.com/355668012
 
-# **Source Code Link:**<br/>
 
-![](https://github.com/luiper79/cs-490-5-Iotrobotics/blob/master/ICP2/SourceCode/ICP2_SourceCode.txt)
+![Source Code Link:](ICP2/SourceCode/ICP2_SourceCode.txt)
 
 # **8)Conclusion.-**<br/>
 
