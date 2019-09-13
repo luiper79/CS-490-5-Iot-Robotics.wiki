@@ -14,9 +14,9 @@ For this project our group was conform of 4 students(Luis Usseglio, Tonderia Kam
    •Dust sensor module  separately.<br/>
    •Display results in IDE monitor.<br/>
   ### Part 2:<br/>
-   •Connect Wifi Module which should be able to transmit the data to cloud.<br/>
-   •Using ThingSpeak API key, try to fetch the sensor data.<br/>
-   •Using ThingSpeak, visualize the data.<br/>
+   •Connect LCD with each component  and display resultsConnect WIFI with each module.<br/>
+   •Transmit  the results for individual modules to ThingSpeak Server separately.<br/>
+   •Visualize  the results  in Mobile.<br/>
   ### Part 3:<br/>
    •Integrate project 1 with the current.<br/>
    •If the heartbeat goes above 170, the red LED light should blink.<br/>
