@@ -18,11 +18,9 @@ For this project our group was conform of 4 students(Luis Usseglio, Tonderia Kam
    •Transmit  the results for individual modules to ThingSpeak Server separately.<br/>
    •Visualize  the results  in Mobile.<br/>
   ### Part 3:<br/>
-   •Integrate project 1 with the current.<br/>
-   •If the heartbeat goes above 170, the red LED light should blink.<br/>
-   •If it drops below 100, the green light should blink.<br/>
-   •Have three functioning buttons. One to to reset, one to turn it off, and one to turn on the LCD.<br/>
+   •Integrate all of the modules together and the complete circuit should be able to transmit the data to ThingSpeak for visualization.<br/>
   ### ICP Bonus Points:<br/>
+   •The bonus part will be announced in the class according to class progress in the specific ICP or ICE.<br/>
 
 # **3)Approaches/Methods.-**<br/>
 We used a bread board to connect the 3 LEDs and switch to the Arduino, all 4 components required resistors to adjust the amps from the 5V power source ( 270 Ohm resistors for the LEDs, and 10 KOhm resistors for the switch). 
