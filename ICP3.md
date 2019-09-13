@@ -1,16 +1,28 @@
 # **Welcome to the CS-490-5/IoT-Robotics Wiki**<br/>
 # **1)Introduction.-**<br/>
 
-For this project our group was conform of 4 students(Luis Usseglio, Tonderia Kambarami, John Purk, and Bader Reed).
+For this project our group was conform of 4 students(Luis Usseglio, Tonderia Kambarami, John Purk, and Bader Reed). The project consisted of creating our own weather station to monitor House temperature.
 
 # **2)Objectives.-**<br/>
-It is a basic IoT project where you are going to design and program the circuit as follows:<br/>
-•	Three LED’s <br/>
-•	Green LED on<br/>
-•	Button press<br/>
-•	Two other LED’s starts blinking<br/>
-•	Change the delay and compare the difference<br/>
-•	Report it to your TA.<br/>
+  These project consisted of three parts and a bonus part as follow below:<br/>
+  ### Part 1:<br/>
+ Assemble the following sensor according to schematics given in the lecture presentation slides:
+   •Temperature sensor Module
+   •Barometer Module
+   •Light sensor module
+   •UV sensor module
+   •Dust sensor module  separately
+   •Display results in IDE monitor
+  ### Part 2:<br/>
+   •Connect Wifi Module which should be able to transmit the data to cloud.<br/>
+   •Using ThingSpeak API key, try to fetch the sensor data.<br/>
+   •Using ThingSpeak, visualize the data.<br/>
+  ### Part 3:<br/>
+   •Integrate project 1 with the current.<br/>
+   •If the heartbeat goes above 170, the red LED light should blink.<br/>
+   •If it drops below 100, the green light should blink.<br/>
+   •Have three functioning buttons. One to to reset, one to turn it off, and one to turn on the LCD.<br/>
+  ### ICP Bonus Points:<br/>
 
 # **3)Approaches/Methods.-**<br/>
 We used a bread board to connect the 3 LEDs and switch to the Arduino, all 4 components required resistors to adjust the amps from the 5V power source ( 270 Ohm resistors for the LEDs, and 10 KOhm resistors for the switch). 
