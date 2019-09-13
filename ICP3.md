@@ -7,12 +7,12 @@ For this project our group was conform of 4 students(Luis Usseglio, Tonderia Kam
   These project consisted of three parts and a bonus part as follow below:<br/>
   ### Part 1:<br/>
  Assemble the following sensor according to schematics given in the lecture presentation slides:
-   •Temperature sensor Module
-   •Barometer Module
-   •Light sensor module
-   •UV sensor module
-   •Dust sensor module  separately
-   •Display results in IDE monitor
+   •Temperature sensor Module.<br/>
+   •Barometer Module.<br/>
+   •Light sensor module.<br/>
+   •UV sensor module.<br/>
+   •Dust sensor module  separately.<br/>
+   •Display results in IDE monitor.<br/>
   ### Part 2:<br/>
    •Connect Wifi Module which should be able to transmit the data to cloud.<br/>
    •Using ThingSpeak API key, try to fetch the sensor data.<br/>
