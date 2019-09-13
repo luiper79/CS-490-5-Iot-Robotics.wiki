@@ -32,30 +32,25 @@ We then used the Arduino IDE to code the logic for the LEDs. Altering the source
 
 # **5)Circuit Diagram.-**<br/>
 
-![](https://github.com/luiper79/cs-490-5-Iotrobotics/blob/master/ICP1/Documentation/images5.jpg)
+![](https://github.com/luiper79/cs-490-5-Iotrobotics/blob/master/ICP3/Documentation/images5.jpg)
 
-![](https://github.com/luiper79/cs-490-5-Iotrobotics/blob/master/ICP1/Documentation/image6.jpg)
+
 
 # **6)Parameters.-**<br/>
 None.
 # **7)Evaluation.-**<br/>
-**A photo of our code can be found below.**
+**Photos of our code can be found below.**
 
 ![](https://github.com/luiper79/cs-490-5-Iotrobotics/blob/master/ICP1/Documentation/SourceCode.png)
 
 <br/>**Images of our set up and how we connected the Arduino board and the breadboard with the resistors and switcher can be found below.**<br/><br/>
 
-![](https://github.com/luiper79/cs-490-5-Iotrobotics/blob/master/ICP1/Documentation/image1.jpeg)
+![](https://github.com/luiper79/cs-490-5-Iotrobotics/blob/master/ICP3/Documentation/image1.jpeg)
 
-
-![](https://github.com/luiper79/cs-490-5-Iotrobotics/blob/master/ICP1/Documentation/image3.jpeg)
-
-
-![](https://github.com/luiper79/cs-490-5-Iotrobotics/blob/master/ICP1/Documentation/image4.jpeg)
 
 # **Project Video:**<br/>
 
-[![ Link for Video Project 1](https://img.vimeo.com/vi/VID/0.jpg)](https://vimeo.com/355668012)
+[![ Link for Video Project 1](https://img.vimeo.com/vi/VID/0.jpg)](https://vimeo.com/)
 
 # **8)Conclusion.-**<br/>
 
