@@ -31,7 +31,17 @@ We split our group into 3, one worked on completing the code, other one worked o
 
 # **5)Circuit Diagram.-**<br/>
 
+![](https://github.com/luiper79/cs-490-5-Iotrobotics/blob/master/ICP3/Documentation/Temperature.jpg)
 
+![](https://github.com/luiper79/cs-490-5-Iotrobotics/blob/master/ICP3/Documentation/DHT22-PinOut_Temperature.jpg)
+
+![](https://github.com/luiper79/cs-490-5-Iotrobotics/blob/master/ICP3/Documentation/schematics_2_Dust.jpg)
+
+![](https://github.com/luiper79/cs-490-5-Iotrobotics/blob/master/ICP3/Documentation/Schemetics_UV.jpg)
+
+![](https://github.com/luiper79/cs-490-5-Iotrobotics/blob/master/ICP3/Documentation/Sketch_Dust.jpg)
+
+![](https://github.com/luiper79/cs-490-5-Iotrobotics/blob/master/ICP3/Documentation/SketchBarometer.jpg)
 
 # **6)Parameters.-**<br/>
 None.
