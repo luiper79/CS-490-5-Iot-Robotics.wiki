@@ -28,20 +28,21 @@ We tested each sensor separately first, so we could make sure everything was wor
 We split our group into 3, one worked on completing the code, and then the other 2 worked on connected different sensors (half and half). We then came back together at the end and put our results together.
 # **5)Circuit Diagram.-**<br/>
 
-![](https://github.com/luiper79/cs-490-5-Iotrobotics/blob/master/ICP3/Documentation/Board1.jpg)
-
 
 
 # **6)Parameters.-**<br/>
 None.
 # **7)Evaluation.-**<br/>
-![](https://github.com/luiper79/cs-490-5-Iotrobotics/blob/master/ICP1/Documentation/SourceCode.png)
 
-<br/>**Images of our set up and how we connected the Arduino board and the breadboard with the resistors and switcher can be found below.**<br/><br/>
+<br/>**Images of our set up and how we connected the Arduino board and the breadboard with the Sensors, cable connections, and resistors can be found below.**<br/><br/>
 
+![](https://github.com/luiper79/cs-490-5-Iotrobotics/blob/master/ICP3/Documentation/Board1.jpeg)
 
+![](https://github.com/luiper79/cs-490-5-Iotrobotics/blob/master/ICP3/Documentation/Board2.jpeg)
 
-![](https://github.com/luiper79/cs-490-5-Iotrobotics/blob/master/ICP3/Documentation/image1.jpeg)
+![](https://github.com/luiper79/cs-490-5-Iotrobotics/blob/master/ICP3/Documentation/Board3.jpeg)
+
+![](https://github.com/luiper79/cs-490-5-Iotrobotics/blob/master/ICP3/Documentation/Board4.jpeg)
 
 
 # **Project Video:**<br/>
