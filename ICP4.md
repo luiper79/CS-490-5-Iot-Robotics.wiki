@@ -33,9 +33,9 @@ None.
 
 ![](https://github.com/luiper79/cs-490-5-Iotrobotics/blob/master/ICP4/Documents/image2.jpg)<br/>
 
-![](https://github.com/luiper79/cs-490-5-Iotrobotics/blob/master/ICP4/Documents/image3.jpg)<br/>
+<br/>![](https://github.com/luiper79/cs-490-5-Iotrobotics/blob/master/ICP4/Documents/image3.jpg)<br/>
 
-![](https://github.com/luiper79/cs-490-5-Iotrobotics/blob/master/ICP4/Documents/image4.jpg)<br/>
+<br/>![](https://github.com/luiper79/cs-490-5-Iotrobotics/blob/master/ICP4/Documents/image4.jpg)<br/>
 
 # **Project Video:**<br/>
 
