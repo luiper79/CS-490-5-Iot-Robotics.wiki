@@ -25,7 +25,10 @@ For this project our group was conform of 4 students(Luis Usseglio, Tonderia Kam
 # **3)Approaches/Methods.-**<br/>
 We tested each sensor separately first, so we could make sure everything was working properly. After, we connected all sensors together, so we could upload the data to the website ThingSpeak. 
 # **4)Workflow.-**<br/>
-We split our group into 3, one worked on completing the code, and then the other 2 worked on connected different sensors (half and half). We then came back together at the end and put our results together.
+We split our group into 3, one worked on completing the code, other one worked on connected different sensors, and the third one was helping with with both code and connections. We then came back together at the end and put our results together. Photos of our work are shown below on the evaluation part and a video for the ThingSpeak data upload. Also, there is a link to the source code below.
+
+[Source Code Link](https://github.com/luiper79/cs-490-5-Iotrobotics/blob/master/ICP/SourceCode/ICP_SourceCode.txt)
+
 # **5)Circuit Diagram.-**<br/>
 
 
