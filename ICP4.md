@@ -20,9 +20,7 @@ We then used the Arduino IDE to code the logic for the LEDs. Altering the source
 
 # **5)Circuit Diagram.-**<br/>
 
-![](https://github.com/luiper79/cs-490-5-Iotrobotics/blob/master/ICP1/Documentation/images5.jpg)
-
-![](https://github.com/luiper79/cs-490-5-Iotrobotics/blob/master/ICP1/Documentation/image6.jpg)
+![](https://github.com/luiper79/cs-490-5-Iotrobotics/blob/master/ICP4/Documents/Circuit%20Diagram.png)
 
 # **6)Parameters.-**<br/>
 None.
