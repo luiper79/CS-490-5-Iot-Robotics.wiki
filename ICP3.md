@@ -60,9 +60,8 @@ None.
 
 # **Project Video:**<br/>
 
-[![ Link for Video Project 1](https://img.vimeo.com/vi/VID/0.jpg)](https://vimeo.com/358702949)
+[![ Link for Video Project 1](https://img.vimeo.com/vi/VID/0.jpg)](https://vimeo.com/359996588)
 
 # **8)Conclusion.-**<br/>
 
-We didn't manage to complete the whole ICP. We ran into the same issues as last time, which is connecting the WiFi to the WiFi hotspot from our phones. We did not manage to test out our setup on a home WiFi network this time due work constraints. We did manage to connect all of the components to the Arduino and show the results on the LCD. With the exception of the Barometer (because the sensor was broken, and there was only one working sensor in class) and the UV sensor (time constraints of the class). All im not the happiest with our results, as the road blocks which we spent the most time on was the WiFi and connecting to the ThingSpeakServer, like the majority of the class. I think if we continue to use the Wifi Sensor we need to find out why it is unable to connect to various WiFi hotspots in the class so that we don't end up spending hours troubleshooting something which may infact not be possible to do.
-
+We did manage to complete the whole ICP3. We ran into the same issues as last time in class, which was connecting the WiFi to the WiFi Hotspot from our phones. We did manage to test out our setup on a home WiFi network this time It worked fine as show on the video. We did manage to connect all of the components to the Arduino and show the results on the LCD, and upload all the data to ThingSpeak. With the exception of the Barometer (because the sensor was broken, and there was only one working sensor in class) and the UV sensor (time constraints of the class). We managed to finish all what it was ask for this project and our understanding about Arduino and components have grown.
