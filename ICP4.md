@@ -13,7 +13,7 @@ For this fourth project our group was conform of 3 students(Luis Usseglio, Tonde
 We used a bread board to connect the LED and Bluetooth sensor to the Arduino, and then we created an app to control the switch on and off of the LED.
 
 # **4)Workflow.-**<br/>
-We then used the Arduino IDE to code the logic for the LEDs. Altering the source code provided to us for this ICP. During the LOW (Off) switch state we set all the LEDs to a HIGH (on). Then once the switch state is changed to HIGH (on) we toggle through each of light on then off using delays and the digitalWrite method native to Arduino. We use the goto method to loop this process indefinitely. 
+We divided the work load into all members of group, we couldn't finish all the project in class since this was a short class, but we manage to finish the project at our homes. In overall, it was an easy project, and we were able to finish all the objectives of this project 
 
 # **5)Circuit Diagram.-**<br/>
 
@@ -44,6 +44,4 @@ None.
 
 # **8)Conclusion.-**<br/>
 
-This ICP was the first one of this semester, and it was fun. I didn't have any earlier experience with Arduino, and I really enjoyed it. This ICP was more about familiarizing ourselves with the Arduino interface, the bread board and components, as well as the logic involved in manipulating the ICPs. We had to connect the Arduino board, which is a microcontroller motherboard, to a bread board. A microcontroller is a simple computer that can run one program at a time, over and over again.  After we connected all the components together, we had to work in the Arduino Ide. We were provided with source code that had some syntax error, and that needed some extra coding. For this, we would add some statements with another method goto(goto is bad programming practice and was only used in this situation for its simplicity). We also tried to improve upon the logic so that the switch can start and stop the traffic light signal. There are a file and a photo of our last source code in the repository.
-
-
+This ICP was the fourth one of this semester, and it was fun to learn how to create an app and have control of the power of the LED via an smart phone.
