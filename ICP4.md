@@ -29,6 +29,8 @@ None.
 
 ![](https://github.com/luiper79/cs-490-5-Iotrobotics/blob/master/ICP4/Documents/MIT%20inventor%20CODE.png)
 
+![](https://github.com/luiper79/cs-490-5-Iotrobotics/blob/master/ICP4/Documents/MIT%20inventor%20CODE_2.png)
+
 <br/>**Images of our set up and how we connected the Arduino board and the breadboard with the resistors and switcher can be found below.**<br/><br/>
 
 ![](https://github.com/luiper79/cs-490-5-Iotrobotics/blob/master/ICP4/Documents/image1.jpg)
