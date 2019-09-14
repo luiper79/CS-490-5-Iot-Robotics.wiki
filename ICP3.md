@@ -1,7 +1,7 @@
 # **Welcome to the CS-490-5/IoT-Robotics Wiki**<br/>
 # **1)Introduction.-**<br/>
 
-For this project our group was conform of 4 students(Luis Usseglio, Tonderia Kambarami, and Bader Reed). The project consisted of creating our own weather station to monitor House temperature.
+For this project our group was conform of 4 students(Luis Usseglio, Tonderia Kambarami, and Bader Reed). The project consisted of creating our own weather station to monitor temperature, humidity, UV light, air quality (how much dust is in the air), and the air pressure. All the data from the sensors should be uploaded to the website ThingSpeak, to be compare it.
 
 # **2)Objectives.-**<br/>
   These project consisted of three parts and a bonus part as follow below:<br/>
