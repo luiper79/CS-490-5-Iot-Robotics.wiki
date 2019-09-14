@@ -23,8 +23,7 @@ For this project our group was conform of 4 students(Luis Usseglio, Tonderia Kam
    •The bonus part will be announced in the class according to class progress in the specific ICP or ICE.<br/>
 
 # **3)Approaches/Methods.-**<br/>
-We used a bread board to connect the 3 LEDs and switch to the Arduino, all 4 components required resistors to adjust the amps from the 5V power source ( 270 Ohm resistors for the LEDs, and 10 KOhm resistors for the switch). 
-
+We tested each sensor separately first, so we could make sure everything was working properly. After, we connected all sensors together, so we could upload the data to the website ThingSpeak. 
 # **4)Workflow.-**<br/>
 We split our group into 3, one worked on completing the code, and then the other 2 worked on connected different sensors (half and half). We then came back together at the end and put our results together.
 # **5)Circuit Diagram.-**<br/>
