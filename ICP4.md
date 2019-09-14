@@ -30,7 +30,7 @@ None.
 
 <br/>**Images of our set up and how we connected the Arduino board and the breadboard with the resistors and switcher can be found below.**<br/><br/>
 
-![](https://github.com/luiper79/cs-490-5-Iotrobotics/blob/master/ICP4/Documents/image1.jpg)
+<img src="https://github.com/luiper79/cs-490-5-Iotrobotics/blob/master/ICP4/Documents/image1.jpg" width="1700" height="500">
 
 ![](https://github.com/luiper79/cs-490-5-Iotrobotics/blob/master/ICP4/Documents/image2.jpg)
 
