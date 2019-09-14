@@ -1,19 +1,15 @@
 # **Welcome to the CS-490-5/IoT-Robotics Wiki**<br/>
 # **1)Introduction.-**<br/>
 
-For this project, our group was conform of 3 students(Luis Usseglio, Kavin Arumugan, and Tonderia Kambarami). The project was a basic IoT project to control spaceship / Fire alarm by the blinks of LED’s.
+For this project our group was conform of 3 students(Luis Usseglio, Tonderia Kambarami, and Bader Reed). The project consisted of creating an Android app development to turn on and off a LED light with Arduino.
 
 # **2)Objectives.-**<br/>
-It is a basic IoT project where you are going to design and program the circuit as follows:<br/>
-•	Three LED’s <br/>
-•	Green LED on<br/>
-•	Button press<br/>
-•	Two other LED’s starts blinking<br/>
-•	Change the delay and compare the difference<br/>
-•	Report it to your TA.<br/>
+• Connect a Blutooth sensor and a LED with Arduino.<br/>
+• Display the results in android app develop using MIT App inventor.<br/>
+• Generate notification if cellphone is connected or not to Bluetooth.<br/>
 
 # **3)Approaches/Methods.-**<br/>
-We used a bread board to connect the 3 LEDs and switch to the Arduino, all 4 components required resistors to adjust the amps from the 5V power source ( 270 Ohm resistors for the LEDs, and 10 KOhm resistors for the switch). 
+We used a bread board to connect the LED and Bluetooth sensor to the Arduino, and then we created an app to control the switch on and off of the LED.
 
 # **4)Workflow.-**<br/>
 We then used the Arduino IDE to code the logic for the LEDs. Altering the source code provided to us for this ICP. During the LOW (Off) switch state we set all the LEDs to a HIGH (on). Then once the switch state is changed to HIGH (on) we toggle through each of light on then off using delays and the digitalWrite method native to Arduino. We use the goto method to loop this process indefinitely. 
