@@ -25,9 +25,9 @@ We then used the Arduino IDE to code the logic for the LEDs. Altering the source
 # **6)Parameters.-**<br/>
 None.
 # **7)Evaluation.-**<br/>
-**A photo of our code can be found below.**
+**Photos of our code can be found below.**
 
-![](https://github.com/luiper79/cs-490-5-Iotrobotics/blob/master/ICP1/Documentation/SourceCode.png)
+![](https://github.com/luiper79/cs-490-5-Iotrobotics/blob/master/ICP4/Documents/MIT%20inventor%20CODE.png)
 
 <br/>**Images of our set up and how we connected the Arduino board and the breadboard with the resistors and switcher can be found below.**<br/><br/>
 
