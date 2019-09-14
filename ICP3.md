@@ -26,8 +26,7 @@ For this project our group was conform of 4 students(Luis Usseglio, Tonderia Kam
 We used a bread board to connect the 3 LEDs and switch to the Arduino, all 4 components required resistors to adjust the amps from the 5V power source ( 270 Ohm resistors for the LEDs, and 10 KOhm resistors for the switch). 
 
 # **4)Workflow.-**<br/>
-We then used the Arduino IDE to code the logic for the LEDs. Altering the source code provided to us for this ICP. During the LOW (Off) switch state we set all the LEDs to a HIGH (on). Then once the switch state is changed to HIGH (on) we toggle through each of light on then off using delays and the digitalWrite method native to Arduino. We use the goto method to loop this process indefinitely. 
-
+We split our group into 3, one worked on completing the code, and then the other 2 worked on connected different sensors (half and half). We then came back together at the end and put our results together.
 # **5)Circuit Diagram.-**<br/>
 
 ![](https://github.com/luiper79/cs-490-5-Iotrobotics/blob/master/ICP3/Documentation/images5.jpg)
@@ -52,6 +51,5 @@ None.
 
 # **8)Conclusion.-**<br/>
 
-This ICP was the first one of this semester, and it was fun. I didn't have any earlier experience with Arduino, and I really enjoyed it. This ICP was more about familiarizing ourselves with the Arduino interface, the bread board and components, as well as the logic involved in manipulating the ICPs. We had to connect the Arduino board, which is a microcontroller motherboard, to a bread board. A microcontroller is a simple computer that can run one program at a time, over and over again.  After we connected all the components together, we had to work in the Arduino Ide. We were provided with source code that had some syntax error, and that needed some extra coding. For this, we would add some statements with another method goto(goto is bad programming practice and was only used in this situation for its simplicity). We also tried to improve upon the logic so that the switch can start and stop the traffic light signal. There are a file and a photo of our last source code in the repository.
-
+We didn't manage to complete the whole ICP. We ran into the same issues as last time, which is connecting the WiFi to the WiFi hotspot from our phones. We did not manage to test out our setup on a home WiFi network this time due work constraints. We did manage to connect all of the components to the Arduino and show the results on the LCD. With the exception of the Barometer (because the sensor was broken, and there was only one working sensor in class) and the UV sensor (time constraints of the class). All im not the happiest with our results, as the road blocks which we spent the most time on was the WiFi and connecting to the ThingSpeakServer, like the majority of the class. I think if we continue to use the Wifi Sensor we need to find out why it is unable to connect to various WiFi hotspots in the class so that we don't end up spending hours troubleshooting something which may infact not be possible to do.
 
