@@ -7,6 +7,7 @@ For this fourth project our group was conform of 3 students(Luis Usseglio, Tonde
 • Connect a Blutooth sensor and a LED with Arduino.<br/>
 • Display the results in android app develop using MIT App inventor.<br/>
 • Generate notification if cellphone is connected or not to Bluetooth.<br/>
+• Control LED power on and off from app.<br/>
 
 # **3)Approaches/Methods.-**<br/>
 We used a bread board to connect the LED and Bluetooth sensor to the Arduino, and then we created an app to control the switch on and off of the LED.
