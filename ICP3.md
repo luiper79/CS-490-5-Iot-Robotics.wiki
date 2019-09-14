@@ -27,7 +27,7 @@ We tested each sensor separately first, so we could make sure everything was wor
 # **4)Workflow.-**<br/>
 We split our group into 3, one worked on completing the code, other one worked on connected different sensors, and the third one was helping with with both code and connections. We then came back together at the end and put our results together. Photos of our work are shown below on the evaluation part and a video for the ThingSpeak data upload. Also, there is a link to the source code below.
 
-[Source Code Link](https://github.com/luiper79/cs-490-5-Iotrobotics/blob/master/ICP/SourceCode/ICP_SourceCode.txt)
+[Source Code Link](https://github.com/luiper79/cs-490-5-Iotrobotics/blob/master/ICP3/Source Code/ICP3.txt)
 
 # **5)Circuit Diagram.-**<br/>
 
