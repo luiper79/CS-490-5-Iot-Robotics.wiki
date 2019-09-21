@@ -6,7 +6,8 @@ For this project, our group was conform of 3 students(Luis Usseglio, Kavin Arumu
 • Create a node-red flow of your choice which should combine all the flows that are done during lecture-4 and lecture-5. The use case designed should be usable and must make sense at the end of deployments. Include all theflows e.g RBE, HTTP, Weather, Change etc<br/>
 
 # **3)Approaches/Methods.-**<br/>
-We used a bread board to connect the 3 LEDs and switch to the Arduino, all 4 components required resistors to adjust the amps from the 5V power source ( 270 Ohm resistors for the LEDs, and 10 KOhm resistors for the switch). 
+We integrate the block code with node red, and got the local weather information from a website. For these, we had to use API keys from the website, twitter, and gmail. Once done with the set up, we were able to update the weather in twitter and an email with the same information.
+
 
 # **4)Workflow.-**<br/>
 We then used the Arduino IDE to code the logic for the LEDs. Altering the source code provided to us for this ICP. During the LOW (Off) switch state we set all the LEDs to a HIGH (on). Then once the switch state is changed to HIGH (on) we toggle through each of light on then off using delays and the digitalWrite method native to Arduino. We use the goto method to loop this process indefinitely. 
