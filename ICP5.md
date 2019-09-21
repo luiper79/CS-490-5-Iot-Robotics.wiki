@@ -8,9 +8,10 @@ For this project, our group was conform of 3 students(Luis Usseglio, Kavin Arumu
 • Extra exercise and bonus point questions will be announced during the class.<br/>
 
 # **3)Approaches/Methods.-**<br/>
-For this project, we decided to work with our own computers, and try to find a way to build a workable code. We were helping each other and comparing our solutions until we come up with a final solution for all the objectives.
-# **4)Workflow.-**<br/>
 We integrate the block code with node red, and got the local weather information from a website. For these, we had to use API keys from the website, twitter, and gmail. Once done with the set up, we were able to update the weather in twitter and an email with the same information. 
+
+# **4)Workflow.-**<br/>
+For this project, we decided to work with our own computers, and try to find a way to build a workable code. We were helping each other and comparing our solutions until we come up with a final solution for all the objectives.
 
 # **5)Circuit Diagram.-**<br/>
 None.
