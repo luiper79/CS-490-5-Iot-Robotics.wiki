@@ -20,12 +20,12 @@ None.
 # **7)Evaluation.-**<br/>
 **A photo of our code can be found below.**
 
-![](https://github.com/luiper79/CS-490-5-Iot-Robotics/blob/master/ICP5/Documents/code.png)
+![](https://github.com/luiper79/CS-490-5-Iot-Robotics/blob/master/ICP5/Documents/code.png)<br/>
 ![](https://github.com/luiper79/CS-490-5-Iot-Robotics/blob/master/ICP5/Documents/code2.png)
 
 <br/>**Images of our results can be found below.**<br/><br/>
 
-![](https://github.com/luiper79/CS-490-5-Iot-Robotics/blob/master/ICP5/Documents/gmail.png)
+![](https://github.com/luiper79/CS-490-5-Iot-Robotics/blob/master/ICP5/Documents/gmail.png)<br/>
 ![](https://github.com/luiper79/CS-490-5-Iot-Robotics/blob/master/ICP5/Documents/twitter.png)
 # **Project Video:**<br/>
 
