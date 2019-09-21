@@ -32,6 +32,5 @@ None.
 [![ Link for Video Project 1](https://img.vimeo.com/vi/VID/0.jpg)](https://vimeo.com/361446241)
 
 # **8)Conclusion.-**<br/>
-
-
+Node-RED offers a simple way to build quick flows that integrate with different IoT hardware devices and sensors, APIs and online services. Before this project, I haven't have any experience with Node red, and it was easy to learn. We did manage to finish all the objectives of the project.  
 
