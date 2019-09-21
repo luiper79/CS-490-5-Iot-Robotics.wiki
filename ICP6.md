@@ -10,7 +10,7 @@ We integrate the block code with node red, and got the local weather information
 
 
 # **4)Workflow.-**<br/>
-We then used the Arduino IDE to code the logic for the LEDs. Altering the source code provided to us for this ICP. During the LOW (Off) switch state we set all the LEDs to a HIGH (on). Then once the switch state is changed to HIGH (on) we toggle through each of light on then off using delays and the digitalWrite method native to Arduino. We use the goto method to loop this process indefinitely. 
+For this project, we decided to work with our own computers, and try to find a way to build a workable code. We were helping each other and comparing our solutions until we come up with a final solution for all the objectives.
 
 # **5)Circuit Diagram.-**<br/>
 None.
