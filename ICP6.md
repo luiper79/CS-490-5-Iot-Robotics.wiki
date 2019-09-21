@@ -1,10 +1,9 @@
 # **Welcome to the CS-490-5/IoT-Robotics Wiki**<br/>
 # **1)Introduction.-**<br/>
-For this project, our group was conform of 3 students(Luis Usseglio, Kavin Arumugan, and Tonderia Kambarami). The project was a basic IoT project to control spaceship / Fire alarm by the blinks of LED’s.
-
+For this project, our group was conform of 3 students(Luis Usseglio, Kavin Arumugan, and Tonderia Kambarami). The project consisted of connecting NodeRED with sensortag and visualizing the data.
 # **2)Objectives.-**<br/>
-•	Change the delay and compare the difference<br/>
-•	Report it to your TA.<br/>
+• Perform all examples that are taught during the lecture.<br/>
+• Create a node-red flow of your choice which should combine all the flows that are done during lecture-4 and lecture-5. The use case designed should be usable and must make sense at the end of deployments. Include all theflows e.g RBE, HTTP, Weather, Change etc<br/>
 
 # **3)Approaches/Methods.-**<br/>
 We used a bread board to connect the 3 LEDs and switch to the Arduino, all 4 components required resistors to adjust the amps from the 5V power source ( 270 Ohm resistors for the LEDs, and 10 KOhm resistors for the switch). 
