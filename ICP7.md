@@ -42,8 +42,7 @@ None.
 
 ![](https://github.com/luiper79/CS-490-5-Iot-Robotics/blob/master/ICP7/Documents/CtoF-js.png)
 
-![](https://github.com/luiper79/CS-490-5-Iot-Robotics/blob/master/ICP7/Documents/CtoF-html.png)
-
+![](https://github.com/luiper79/CS-490-5-Iot-Robotics/blob/master/ICP7/Documents/CtF-html.png)
 
 ![](https://github.com/luiper79/CS-490-5-Iot-Robotics/blob/master/ICP7/Documents/packaje-json.png)
 
