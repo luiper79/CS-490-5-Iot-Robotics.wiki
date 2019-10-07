@@ -32,7 +32,12 @@ None.
 
 <br/>**Images of our code to create the node lower case and Temperature from Celsius to Fahrenheit.**<br/><br/>
 
+![](https://github.com/luiper79/CS-490-5-Iot-Robotics/blob/master/ICP7/Documents/lower-case-js.png)
+
+![](https://github.com/luiper79/CS-490-5-Iot-Robotics/blob/master/ICP7/Documents/lower-case-html.png)
+
 ![](https://github.com/luiper79/CS-490-5-Iot-Robotics/blob/master/ICP7/Documents/Package-json.png)
+
 # **Project Video:**<br/>
 
 [![ Link for Video Project 1](https://img.vimeo.com/vi/VID/0.jpg)](https://vimeo.com/355668012)
