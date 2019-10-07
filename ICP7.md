@@ -22,7 +22,9 @@ None.
 # **7)Evaluation.-**<br/>
 **A photo of our block code can be found below.**
 
-![](https://github.com/luiper79/CS-490-5-Iot-Robotics/blob/master/ICP7/Documents/Screenshot%20from%202019-10-06%2023-03-59.png)
+![](https://github.com/luiper79/CS-490-5-Iot-Robotics/blob/master/ICP7/Documents/nodeRed1.png)
+
+![](https://github.com/luiper79/CS-490-5-Iot-Robotics/blob/master/ICP7/Documents/nodeRed2.png)
 
 <br/>**Images of our set up and how we connected the Arduino board and the breadboard LED's.**<br/><br/>
 
