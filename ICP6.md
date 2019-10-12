@@ -1,6 +1,7 @@
 # **Welcome to the CS-490-5/IoT-Robotics Wiki**<br/>
 # **1)Introduction.-**<br/>
-For this project, our group was conform of 3 students(Luis Usseglio, Kavin Arumugan, and Tonderia Kambarami). The project consisted of connecting NodeRED with sensortag and visualizing the data.
+For this project, our group was conform of 4 students(Luis Usseglio, Reed bader, Tarik Salay, and Tonderia Kambarami). The project consisted of connecting NodeRED with sensortag and visualizing the data and visualize all the sensor related info on NodeRED dashboard.
+ 
 # **2)Objectives.-**<br/>
 • Perform all examples that are taught during the lecture.<br/>
 • Create a node-red flow of your choice which should combine all the flows that are done during lecture-4 and lecture-5. The use case designed should be usable and must make sense at the end of deployments. Include all theflows e.g RBE, HTTP, Weather, Change etc<br/>
@@ -25,20 +26,15 @@ None.
 # **6)Parameters.-**<br/>
 None.
 # **7)Evaluation.-**<br/>
-**A photo of our code can be found below.**
+**Some photos of our code can be found below.**
 
-![](https://github.com/luiper79/cs-490-5-Iotrobotics/blob/master/ICP1/Documentation/SourceCode.png)
-
-<br/>**Images of our set up and how we connected the Arduino board and the breadboard with the resistors and switcher can be found below.**<br/><br/>
-
-![](https://github.com/luiper79/cs-490-5-Iotrobotics/blob/master/ICP1/Documentation/image1.jpeg)
-
-
-# **Project Video:**<br/>
-
-[![ Link for Video Project 1](https://img.vimeo.com/vi/VID/0.jpg)](https://vimeo.com/355668012)
+![](https://github.com/luiper79/CS-490-5-Iot-Robotics/blob/master/ICP6/Documents/Image1.png)
+![](https://github.com/luiper79/CS-490-5-Iot-Robotics/blob/master/ICP6/Documents/Image2.png)
+![](https://github.com/luiper79/CS-490-5-Iot-Robotics/blob/master/ICP6/Documents/Image3.png)
+![](https://github.com/luiper79/CS-490-5-Iot-Robotics/blob/master/ICP6/Documents/Image4.png)
+![](https://github.com/luiper79/CS-490-5-Iot-Robotics/blob/master/ICP6/Documents/Image5.png)
 
 # **8)Conclusion.-**<br/>
-
+We run into a lot of problems during this ICP, but one of our team mates got to finish the ICP (Tonderia). I run into problems while running node-red in my windows 10, so for this ICP i couldn't cooperate much. In overall, I understood to main goals of this project, and if I wouldn't run with computer problems I probably would finished.
 
 
