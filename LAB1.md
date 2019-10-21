@@ -12,10 +12,13 @@ The main objectives are:<br/>
 •Adafruit Dashboard should have some good visualization.<br/>
 •The better the visualizations the better the grade.<br/>
 # **3)Approaches/Methods.-**<br/>
+For this lab#1, we decided to use our old ICP'S since this lab it was based in all the work that we had done in the past we in each ICP.
 
 # **4)Workflow.-**<br/>
+Everything was working well until we tried to upload the data to Adafruit, and we got stuck in this part. We spend several days trying to figured a way to upload the data to Adafruit and other frameworks, but we couldn't finish that part. We managed to integrate all the sensors from the past ICPS, and we also created an app to manipulate the data readings in our LCD screen. Our results are shown below.
 
 # **5)Circuit Diagram.-**<br/>
+
 
 
 # **6)Parameters.-**<br/>
