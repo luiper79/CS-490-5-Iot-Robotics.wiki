@@ -74,7 +74,7 @@ None.
 
 [![ Bluetooth app video](https://img.vimeo.com/vi/VID/0.jpg)](https://vimeo.com/367669941)
 
-[![ LCD display video](https://img.vimeo.com/vi/VID/0.jpg)](https://vimeo.com/367669941)
+[![ LCD display video](https://img.vimeo.com/vi/VID/0.jpg)](https://vimeo.com/359996588)
 
 # **8)Conclusion.-**<br/>
 
