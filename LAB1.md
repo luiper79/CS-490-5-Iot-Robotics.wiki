@@ -21,6 +21,16 @@ The main objectives are:<br/>
 # **6)Parameters.-**<br/>
 None.
 # **7)Evaluation.-**<br/>
+<br/>**Images of our set up and how we connected the Arduino board and the breadboard with the Sensors, cable connections, and resistors can be found below.**<br/><br/>
+
+![](https://github.com/luiper79/cs-490-5-Iotrobotics/blob/master/ICP3/Documentation/Board1.jpeg)
+
+![](https://github.com/luiper79/cs-490-5-Iotrobotics/blob/master/ICP3/Documentation/Board2.jpeg)
+
+![](https://github.com/luiper79/cs-490-5-Iotrobotics/blob/master/ICP3/Documentation/Board3.jpeg)
+
+![](https://github.com/luiper79/cs-490-5-Iotrobotics/blob/master/ICP3/Documentation/Board4.jpeg)
+
 **Some photos of our code for the app can be found below and how it looks.**
 
 ![](https://github.com/luiper79/CS-490-5-Iot-Robotics/blob/master/LAB1/Documents/app1.png)
