@@ -39,6 +39,11 @@ Weather sensors circuit diagrams show below:
 # **6)Parameters.-**<br/>
 None.
 # **7)Evaluation.-**<br/>
+<br/>**Images of our set up with Adafruit and results in LCD and Serial monitor**<br/><br/>
+
+![](https://github.com/luiper79/cs-490-5-Iotrobotics/blob/master/ICP3/Documentation/Board1.jpeg)
+![](https://github.com/luiper79/cs-490-5-Iotrobotics/blob/master/ICP3/Documentation/Board1.jpeg)
+
 <br/>**Images of our set up and how we connected the Arduino board and the breadboard with the Sensors, cable connections, and resistors can be found below.**<br/><br/>
 
 ![](https://github.com/luiper79/cs-490-5-Iotrobotics/blob/master/ICP3/Documentation/Board1.jpeg)
