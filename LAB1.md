@@ -77,4 +77,5 @@ None.
 [![ LCD display video](https://img.vimeo.com/vi/VID/0.jpg)](https://vimeo.com/359996588)
 
 # **8)Conclusion.-**<br/>
+For this lab, we had some problems with uploading the data to Adafruit, we got a connection, but we couldn't upload the data consistently. Other than that, we manage to put all the sensors together and print the results to an LCD screen and control the views with our app.
 
