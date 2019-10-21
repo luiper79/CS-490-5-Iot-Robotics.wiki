@@ -70,7 +70,7 @@ None.
 # **LAB Video:**<br/>
 [![ Adafruit video](https://img.vimeo.com/vi/VID/0.jpg)](https://vimeo.com/367669418)
 
-[![ Adafruit video](https://img.vimeo.com/vi/VID/0.jpg)](https://vimeo.com/367669941)
+[![ Bluetooth app video](https://img.vimeo.com/vi/VID/0.jpg)](https://vimeo.com/367669941)
 
 # **8)Conclusion.-**<br/>
 
