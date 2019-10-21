@@ -13,7 +13,7 @@ For this LAB # 1, our group was conform of 3 students(Luis Usseglio, Tonderia Ka
 # **6)Parameters.-**<br/>
 None.
 # **7)Evaluation.-**<br/>
-**A photo of our code can be found below.**
+**Some photos of our code for the app can be found below and how it looks.**
 
 ![](https://github.com/luiper79/CS-490-5-Iot-Robotics/blob/master/LAB1/Documents/app1.png)
 
@@ -24,10 +24,10 @@ None.
 ![](https://github.com/luiper79/CS-490-5-Iot-Robotics/blob/master/LAB1/Documents/app3.png)
 
 
-![](https://github.com/luiper79/CS-490-5-Iot-Robotics/blob/master/LAB1/Documents/app4.png)
+![](https://github.com/luiper79/CS-490-5-Iot-Robotics/blob/master/LAB1/Documents/app4.jpg)
 
 
-![](https://github.com/luiper79/CS-490-5-Iot-Robotics/blob/master/LAB1/Documents/app5.png)
+![](https://github.com/luiper79/CS-490-5-Iot-Robotics/blob/master/LAB1/Documents/app5.jpg)
 
 
 ![](https://github.com/luiper79/CS-490-5-Iot-Robotics/blob/master/LAB1/Documents/app6.png)
