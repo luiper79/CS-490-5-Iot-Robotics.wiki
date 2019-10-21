@@ -68,6 +68,8 @@ None.
 
 
 # **LAB Video:**<br/>
+[![ Adadfruit video](https://img.vimeo.com/vi/VID/0.jpg)]()
+
 
 [![ Link for Video Project 1](https://img.vimeo.com/vi/VID/0.jpg)]()
 
