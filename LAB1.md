@@ -14,6 +14,9 @@ The main objectives are:<br/>
 # **3)Approaches/Methods.-**<br/>
 For this # 1 lab, we decided to use our old ICPS since this lab was based on all the work we had done in the past in each ICP.
 
+[Source Code Link](https://github.com/luiper79/cs-490-5-Iotrobotics/blob/master/ICP2/SourceCode/ICP2_SourceCode.txt)
+
+
 # **4)Workflow.-**<br/>
 Everything was working well until we tried to upload the data to Adafruit, and we got stuck in this part. We spend several days trying to figured a way to upload the data to Adafruit and other frameworks, but we couldn't finish that part. We managed to integrate all the sensors from the past ICPS, and we also created an app to manipulate the data readings in our LCD screen. Our results are shown below.
 
