@@ -21,7 +21,18 @@ Everything was working well until we tried to upload the data to Adafruit, and w
 Heartbeat pulse sensor:
 <img src="https://github.com/luiper79/cs-490-5-Iotrobotics/blob/master/ICP2/Documentation/Diagram.png" width="1700" height="500">
 
+Weather sensors circuit diagrams show below:
+![](https://github.com/luiper79/cs-490-5-Iotrobotics/blob/master/ICP3/Documentation/Temperature.jpg)
 
+![](https://github.com/luiper79/cs-490-5-Iotrobotics/blob/master/ICP3/Documentation/DHT22-PinOut_Temperature.jpg)
+
+![](https://github.com/luiper79/cs-490-5-Iotrobotics/blob/master/ICP3/Documentation/schematics_2_Dust.jpg)
+
+![](https://github.com/luiper79/cs-490-5-Iotrobotics/blob/master/ICP3/Documentation/Schemetics_UV.jpg)
+
+![](https://github.com/luiper79/cs-490-5-Iotrobotics/blob/master/ICP3/Documentation/Sketch_Dust.jpg)
+
+![](https://github.com/luiper79/cs-490-5-Iotrobotics/blob/master/ICP3/Documentation/SketchBarometer.jpg)
 
 # **6)Parameters.-**<br/>
 None.
