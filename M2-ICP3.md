@@ -2,15 +2,20 @@
 # **1)Introduction.-**<br/>
 
 # **2)Objectives.-**<br/>
+For this ICP3 from Module 2 we had to work as follow:<br/>
+Part –1:<br/>
+Send tweet from raspberry pi using:<br/>
+a.Text and<br/> 
+b.Image<br/>
+Part -2:<br/>
+Should be done according to the following points:1.Connect Arduinoto raspberry using wireless module2.Should be two-way communication3.Send text from Arduino to raspberry pi which should be posted to twitter.4.Send image from Arduino to raspberry and then to twitter.<br/>
 
 # **3)Approaches/Methods.-**<br/>
 
 # **4)Workflow.-**<br/>
 
 # **5)Circuit Diagram.-**<br/>
-
-![](https://github.com/luiper79/cs-490-5-Iotrobotics/blob/master/ICP1/Documentation/images5.jpg)
-
+None
 # **6)Parameters.-**<br/>
 None.
 # **7)Evaluation.-**<br/>
