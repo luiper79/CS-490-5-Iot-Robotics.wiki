@@ -1,6 +1,6 @@
 # **Welcome to the CS-490-5/IoT-Robotics Wiki**<br/>
 # **1)Introduction.-**<br/>
-
+For this fourth project our group was conform of 4 students(Luis Usseglio, Tonderia Kambarami, Tarik Salay, and Bader Reed). The project consisted of creating bots to communicate Raspberry pi with twitter, and also with Arduino.
 # **2)Objectives.-**<br/>
 For this ICP3 from Module 2 we had to work as follow:<br/>
 Part –1:<br/>
