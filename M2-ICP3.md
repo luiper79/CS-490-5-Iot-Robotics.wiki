@@ -11,6 +11,11 @@ Part -2:<br/>
 Should be done according to the following points:1.Connect Arduinoto raspberry using wireless module2.Should be two-way communication3.Send text from Arduino to raspberry pi which should be posted to twitter.4.Send image from Arduino to raspberry and then to twitter.<br/>
 
 # **3)Approaches/Methods.-**<br/>
+We created a twitter account and after we created an app in twitter, so we could get the Api to upload data to twitter app. An image of code set up it is shown below:<br/>
+
+![](https://github.com/luiper79/CS-490-5-Iot-Robotics/blob/master/MOD2-ICP3/Documentation/twitter3.png)
+
+
 
 # **4)Workflow.-**<br/>
 
