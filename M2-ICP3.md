@@ -21,6 +21,10 @@ We created a twitter account and after we created an app in twitter, so we could
 
 ![](https://github.com/luiper79/CS-490-5-Iot-Robotics/blob/master/MOD2-ICP3/Documentation/Rasp4.jpg)
 
+Code for the Arduino is shown below:
+
+![](https://github.com/luiper79/CS-490-5-Iot-Robotics/blob/master/MOD2-ICP3/Documentation/Arduino.png)
+
 # **4)Workflow.-**<br/>
 Everything work smooth for this ICP, we manage to finish all what it was assigned in class.
 
