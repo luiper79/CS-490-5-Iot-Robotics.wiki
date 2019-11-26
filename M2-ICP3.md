@@ -13,7 +13,13 @@ Should be done according to the following points:1.Connect Arduinoto raspberry u
 # **3)Approaches/Methods.-**<br/>
 We created a twitter account and after we created an app in twitter, so we could get the Api to upload data to twitter app. An image of code set up in Raspberry py, it is shown below:<br/>
 
-![](https://github.com/luiper79/CS-490-5-Iot-Robotics/blob/master/MOD2-ICP3/Documentation/twitter3.png)
+![](https://github.com/luiper79/CS-490-5-Iot-Robotics/blob/master/MOD2-ICP3/Documentation/Rasp1.jpg)
+
+![](https://github.com/luiper79/CS-490-5-Iot-Robotics/blob/master/MOD2-ICP3/Documentation/Rasp2.jpg)
+
+![](https://github.com/luiper79/CS-490-5-Iot-Robotics/blob/master/MOD2-ICP3/Documentation/Rasp3.jpg)
+
+![](https://github.com/luiper79/CS-490-5-Iot-Robotics/blob/master/MOD2-ICP3/Documentation/Rasp4.jpg)
 
 # **4)Workflow.-**<br/>
 Everything work smooth for this ICP, we manage to finish all what it was assigned in class.
