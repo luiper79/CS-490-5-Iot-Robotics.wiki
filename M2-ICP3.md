@@ -19,7 +19,9 @@ We created a twitter account and after we created an app in twitter, so we could
 Everything work smooth for this ICP, we manage to finish all what it was assigned in class.
 
 # **5)Circuit Diagram.-**<br/>
-None
+![](https://github.com/luiper79/CS-490-5-Iot-Robotics/blob/master/MOD2-ICP3/Documentation/Diagram1.png)
+
+![](https://github.com/luiper79/CS-490-5-Iot-Robotics/blob/master/MOD2-ICP3/Documentation/Diagram2.png)
 # **6)Parameters.-**<br/>
 None.
 # **7)Evaluation.-**<br/>
