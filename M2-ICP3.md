@@ -33,8 +33,6 @@ None.
 # **7)Evaluation.-**<br/>
 **A photo of our code can be found below.**
 
-![](https://github.com/luiper79/CS-490-5-Iot-Robotics/blob/master/MOD2-ICP3/Documentation/twitter1.png)
-
 ![](https://github.com/luiper79/CS-490-5-Iot-Robotics/blob/master/MOD2-ICP3/Documentation/twitter2.png)
 
 # **Project Video:**<br/>
@@ -42,4 +40,4 @@ None.
 [![ Link for Project Video](https://img.vimeo.com/vi/VID/0.jpg)](https://vimeo.com/371804195)
 
 # **8)Conclusion.-**<br/>
-This project was easier compare with the last ICPS, and we manage to finish the whole project on time.
+This project was easier compare with the last ICPS, and we manage to finish the whole project on time with the exection of the photo part.
