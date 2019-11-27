@@ -39,6 +39,10 @@ None.
 
 ![](https://github.com/luiper79/CS-490-5-Iot-Robotics/blob/master/MOD2-ICP1/Documentation/test4.png)
 
+![](https://github.com/luiper79/CS-490-5-Iot-Robotics/blob/master/MOD2-ICP1/Documentation/test5.png)
+
+![](https://github.com/luiper79/CS-490-5-Iot-Robotics/blob/master/MOD2-ICP1/Documentation/test6.png)
+
 # **Project Video:**<br/>
 
 [![ Link for Video Project 1](https://img.vimeo.com/vi/VID/0.jpg)](https://vimeo.com/375830593)
