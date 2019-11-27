@@ -1,9 +1,11 @@
 # **Welcome to the CS-490-5/IoT-Robotics Wiki**<br/>
 # **1)Introduction.-**<br/>
-
+For this project number one of Module 2, our group was conform of 4 students(Luis Usseglio, Tonderia Kambarami, Reed Bader, and Tarik Salay). For this project, we created a simple flask app which would house our audio recognition project. The audio recognition runs on a TensorFlow backend where we run a pre-trained VGG-19 model to do audio classification on 10 second snippets of audio. The training dataset used was the Respiratory Sound Database provided by Kaggle.
 # **2)Objectives.-**<br/>
-
+The objective is to be able to use a pre-trained model to identify the health state of users based on audio from the heart or lungs coming through the Stethoscope 1. Have all this packaged in an application and allow automatic delivery from audio file recording to the output from TensorFlow.
 # **3)Approaches/Methods.-**<br/>
+Flask Application
+We used flask as our application framework because its Python based, which allows for easier integration with the TensorFlow/Pytorch. The Flask application opens to the main page where the user can upload audio segments to their application using the set of functions below:
 
 # **4)Workflow.-**<br/>
 
