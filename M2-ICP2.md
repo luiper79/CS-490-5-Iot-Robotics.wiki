@@ -12,9 +12,6 @@ The functions break the audio file down into smaller segments, then turns them i
 **Machine Learning**<br/>
 We used the VGG-19 pretrained model and trained it using the Respiratory Sound Database provided by Kaggle. With this model we pass the wav plots from the flask app into the model and run classification to get an estimated value. The functions required for machine learning are found below.
 ![](https://github.com/luiper79/cs-490-5-Iotrobotics/blob/master/ICP1/Documentation/images5.jpg)
-**Evaluation**<br/>
-While we successfully created an application which could do audio classification there where some limitations we ran into. First of all the re training the VGG-19 model in real-time was unsuccessful and would crash the flash application. We believe this is due to the sheer size of the Respiratory Dataset. Also the classification accuracy (especially when considering multiple classes) was extremely poor, maxing out at 20%. 
-![](https://github.com/luiper79/cs-490-5-Iotrobotics/blob/master/ICP1/Documentation/images5.jpg)
 # **4)Workflow.-**<br/>
 
 # **5)Circuit Diagram.-**<br/>
@@ -24,6 +21,9 @@ While we successfully created an application which could do audio classification
 # **6)Parameters.-**<br/>
 None.
 # **7)Evaluation.-**<br/>
+**Evaluation**<br/>
+While we successfully created an application which could do audio classification there where some limitations we ran into. First of all the re training the VGG-19 model in real-time was unsuccessful and would crash the flash application. We believe this is due to the sheer size of the Respiratory Dataset. Also the classification accuracy (especially when considering multiple classes) was extremely poor, maxing out at 20%.
+
 **A photo of our code can be found below.**
 
 ![](https://github.com/luiper79/cs-490-5-Iotrobotics/blob/master/ICP1/Documentation/SourceCode.png)
@@ -31,7 +31,7 @@ None.
 
 # **Project Video:**<br/>
 
-[![ Link for Video Project 1](https://img.vimeo.com/vi/VID/0.jpg)](https://vimeo.com/355668012)
+[![ Link for Video Project 1](https://img.vimeo.com/vi/VID/0.jpg)](https://vimeo.com/375818026)
 
 # **8)Conclusion.-**<br/>
 
