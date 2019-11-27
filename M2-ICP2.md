@@ -17,7 +17,7 @@ The functions break the audio file down into smaller segments, then turns them i
 
 **Machine Learning**<br/>
 We used the VGG-19 pretrained model and trained it using the Respiratory Sound Database provided by Kaggle. With this model we pass the wav plots from the flask app into the model and run classification to get an estimated value. The functions required for machine learning are found below.
-![](https://github.com/luiper79/cs-490-5-Iotrobotics/blob/master/ICP1/Documentation/images5.jpg)
+![](https://github.com/luiper79/CS-490-5-Iot-Robotics/blob/master/MOD2-ICP2/Documentation/MachineLearning_FeatureExtraction.PNG)
 # **4)Workflow.-**<br/>
 
 # **5)Circuit Diagram.-**<br/>
