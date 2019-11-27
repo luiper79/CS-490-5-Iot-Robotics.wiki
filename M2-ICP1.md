@@ -1,6 +1,6 @@
 # **Welcome to the CS-490-5/IoT-Robotics Wiki**<br/>
 # **1)Introduction.-**<br/>
-For this project number one of Module 2, our group was conform of 3 students(Luis Usseglio, Reed Bader, and Tarik Salay). 
+For this project number one of Module 2, our group was conform of 3 students(Luis Usseglio, Tonderia Kambarami, Reed Bader, and Tarik Salay). The project consisted on getting familiar with Raspberry py and Image recognition.
 # **2)Objectives.-**<br/>
 The objectives for this ICP are:<br/>
  1.Create upload button to upload wav file.<br/>
