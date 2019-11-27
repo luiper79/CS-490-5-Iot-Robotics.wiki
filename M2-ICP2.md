@@ -3,14 +3,17 @@
 For this project number one of Module 2, our group was conform of 4 students(Luis Usseglio, Tonderia Kambarami, Reed Bader, and Tarik Salay). For this project, we created a simple flask app which would house our audio recognition project. The audio recognition runs on a TensorFlow backend where we run a pre-trained VGG-19 model to do audio classification on 10 second snippets of audio. The training dataset used was the Respiratory Sound Database provided by Kaggle.
 # **2)Objectives.-**<br/>
 The objective is to be able to use a pre-trained model to identify the health state of users based on audio from the heart or lungs coming through the Stethoscope 1. Have all this packaged in an application and allow automatic delivery from audio file recording to the output from TensorFlow.
+
 # **3)Approaches/Methods.-**<br/>
 **Flask Application**<br/>
 We used flask as our application framework because its Python based, which allows for easier integration with the TensorFlow/Pytorch. The Flask application opens to the main page where the user can upload audio segments to their application using the set of functions below:
-![](https://github.com/luiper79/CS-490-5-Iot-Robotics/blob/master/MOD2-ICP2/Documentation/FlaskSetUp.PNG)
 
 ![](https://github.com/luiper79/CS-490-5-Iot-Robotics/blob/master/MOD2-ICP2/Documentation/MainFlaskRoutes.PNG)
+
 The functions break the audio file down into smaller segments, then turns them into waveform plots. Which are then passed to the machine learning backend of the application. Flask set up is as follows: 
-![](https://github.com/luiper79/cs-490-5-Iotrobotics/blob/master/ICP1/Documentation/images5.jpg)
+
+![](https://github.com/luiper79/CS-490-5-Iot-Robotics/blob/master/MOD2-ICP2/Documentation/FlaskSetUp.PNG)
+
 **Machine Learning**<br/>
 We used the VGG-19 pretrained model and trained it using the Respiratory Sound Database provided by Kaggle. With this model we pass the wav plots from the flask app into the model and run classification to get an estimated value. The functions required for machine learning are found below.
 ![](https://github.com/luiper79/cs-490-5-Iotrobotics/blob/master/ICP1/Documentation/images5.jpg)
