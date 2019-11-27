@@ -36,6 +36,7 @@ While we successfully created an application which could do audio classification
 
 ![](https://github.com/luiper79/CS-490-5-Iot-Robotics/blob/master/MOD2-ICP2/Documentation/MachineLearning_Output.PNG)
 
+![](https://github.com/luiper79/CS-490-5-Iot-Robotics/blob/master/MOD2-ICP2/Documentation/Output.PNG)
 
 # **Project Video:**<br/>
 
