@@ -51,4 +51,4 @@ None.
 
 
 # **8)Conclusion.-**<br/>
-
+This was another fun ICP, it was a little harder than usual because we were new to Raspberry py. We manage to finish after some problems.
