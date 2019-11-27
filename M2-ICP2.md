@@ -16,7 +16,7 @@ We used the VGG-19 pretrained model and trained it using the Respiratory Sound D
 
 # **5)Circuit Diagram.-**<br/>
 
-![](https://github.com/luiper79/cs-490-5-Iotrobotics/blob/master/ICP1/Documentation/images5.jpg)
+None.
 
 # **6)Parameters.-**<br/>
 None.
