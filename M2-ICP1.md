@@ -11,7 +11,7 @@ The objectives for this ICP are:<br/>
 For this ICP, we work some part of the assignment in class, and the rest at home. We manage to finish the project, but the raspberry gave some hard time because we were new to this technology.
 
 # **4)Workflow.-**<br/>
-we started by doing updates and upgrades to Raspberry py, and later we installed all the python packages that were require to do the machine learning part
+We started by doing updates and upgrades to Raspberry py, and later we installed all the python packages that were require to do the machine learning part. We run into some troubles with the updates, but after that we manage to finish the image recognition which was basically the whole project. There is a link to our source code below and photos of the Raspeberry setup.<br/>
 [Source Code Link](https://github.com/luiper79/CS-490-5-Iot-Robotics/blob/master/MOD2-ICP1/SourceCode/sourceCode.txt) <br/>
 
 ![](https://github.com/luiper79/CS-490-5-Iot-Robotics/blob/master/MOD2-ICP1/Documentation/Rasp1.jpg)
