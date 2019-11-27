@@ -8,6 +8,7 @@ The objectives for this ICP are:<br/>
  3.Develop web app/ desktop app / mobile app to display recognized image
 
 # **3)Approaches/Methods.-**<br/>
+For this ICP, we work some part of the assignment in class, and the rest at home. We manage to finish the project, but the raspberry gave some hard time because we were new to this technology.
 
 # **4)Workflow.-**<br/>
 
