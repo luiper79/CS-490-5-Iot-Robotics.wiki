@@ -2,15 +2,17 @@
 # **1)Introduction.-**<br/>
 
 # **2)Objectives.-**<br/>
+The objectives for this ICP are:<br/>
+ 1.Create upload button to upload wav file.<br/>
+ 2.Use pre trained machine learning model.<br/>
+ 3.Develop web app/ desktop app / mobile app to display recognized image
 
 # **3)Approaches/Methods.-**<br/>
 
 # **4)Workflow.-**<br/>
 
 # **5)Circuit Diagram.-**<br/>
-
-![](https://github.com/luiper79/cs-490-5-Iotrobotics/blob/master/ICP1/Documentation/images5.jpg)
-
+None
 # **6)Parameters.-**<br/>
 None.
 # **7)Evaluation.-**<br/>
