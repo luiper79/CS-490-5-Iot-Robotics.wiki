@@ -52,7 +52,7 @@ We had problem with one of the wheels and power-related issues. After we were ab
 
 # **Project Video:**<br/>
 
-[Video1](https://vimeo.com/376704990)
+[Video1](https://vimeo.com/376704990)<br/>
 [Video2](https://vimeo.com/376705262)
 
 # **8)Conclusion**<br/>
