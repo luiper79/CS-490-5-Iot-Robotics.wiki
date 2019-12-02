@@ -14,8 +14,8 @@ Link for source code for Arduino shown below:<br/>
 [Arduino Source Code Link](https://github.com/luiper79/CS-490-5-Iot-Robotics/blob/master/MOD2-ICP5/Source%20Code/camera.py)<br/>
 Link for Raspberry Py shown below:<br/>
 [Raspberry py Source Code Link](https://github.com/luiper79/CS-490-5-Iot-Robotics/blob/master/MOD2-ICP5/Source%20Code/camera.py)<br/>
-Photos of our approach are shown below:<br/>
-**A photo of our code can be found below.**
+
+**Photos of our approach and source code can be found below.**
 
 ![](https://github.com/tariksalay/iot-robotics/blob/master/MOD2-ICP5/Documentation/code1.png)
 ![](https://github.com/tariksalay/iot-robotics/blob/master/MOD2-ICP5/Documentation/code2.png)
