@@ -55,7 +55,7 @@ Some cute images from Raspberry Py shown below:
 
 # **Project Video:**<br/>
 
-[Video1](https://vimeo.com/376704990)
+[Video1](https://vimeo.com/376704990)<br/>
 [Video2](https://vimeo.com/376705262)
 
 # **8)Conclusion**<br/>
