@@ -3,7 +3,7 @@
  
 
 # **1)Introduction.-**<br/>
-For this fourth project our group was conform of 4 students(Luis Usseglio, Tonderia Kambarami, Tarik Salay, and Bader Reed). The project was to assemble and program a robotic arm to be able to perform tasks on comand, using a mobile app.
+For this sisth project our group was conform of 4 students(Luis Usseglio, Tonderia Kambarami, Tarik Salay, and Bader Reed). The project was to assemble and program a robotic arm to be able to perform tasks on comand, using a mobile app.
 
  
 
