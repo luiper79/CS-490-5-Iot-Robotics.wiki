@@ -56,7 +56,8 @@ Photo's of the set up and links to the code and test code
 
  
 
-# **8)Conclusion.-**<br/> This Project was fun and ultimately was rewarding to complete
+# **8)Conclusion.-**<br/>
+This Project was fun and ultimately was rewarding to complete
 
  
 
