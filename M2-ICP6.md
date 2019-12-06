@@ -22,9 +22,11 @@ We spent the time, creating the arm first then moved on to  the app and code (bo
  
 
 # **4)Workflow.-**<br/>
-We had a small hiccup, but nothing some checking our bases wouldn't solve.
+We had a small hiccup, but nothing some checking our bases wouldn't solve. Our source code links are shown below:<br/>
+[Test code](https://github.com/rmbgdf/IOTRobtics-CS490/blob/master/MC%20ICP%206%20and%207/Test%20code.txt)<br/>
 
- 
+[Source code](https://github.com/rmbgdf/IOTRobtics-CS490/blob/master/MC%20ICP%206%20and%207/source%20code.txt)
+
 
 # **5)Circuit Diagram.-**<br/>
 
@@ -45,10 +47,6 @@ Photo's of the set up and links to the code and test code
 ![](https://github.com/rmbgdf/IOTRobtics-CS490/blob/master/MC%20ICP%206%20and%207/Pictures/20191205_191322.jpg?raw=true)
 
 ![](https://github.com/rmbgdf/IOTRobtics-CS490/blob/master/MC%20ICP%206%20and%207/Pictures/20191205_191330.jpg?raw=true)
-
-[Test code](https://github.com/rmbgdf/IOTRobtics-CS490/blob/master/MC%20ICP%206%20and%207/Test%20code.txt)
-
-[Source code](https://github.com/rmbgdf/IOTRobtics-CS490/blob/master/MC%20ICP%206%20and%207/source%20code.txt)
 
  **Video**<br/>
 
