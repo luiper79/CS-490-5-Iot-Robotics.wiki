@@ -1,6 +1,6 @@
 # **Welcome to the CS-490-5/IoT-Robotics Wiki**<br/>
 # **Introduction**<br/>
-The objective of this lab was to build a raspberry pi based program to detect keywords from live streaming audio. The system will detect the keyword and display how many times it was repeated on the screen. Our system didnt read words from a wav file but rather live audio from a microphone. Completing the bonus
+For this Lab 2 project our group was conform of 4 students(Luis Usseglio, Tonderia Kambarami, Tarik Salay, and Bader Reed). The objective of this lab was to build a raspberry pi based program to detect keywords from live streaming audio. The system will detect the keyword and display how many times it was repeated on the screen. Our system didnt read words from a wav file but rather live audio from a microphone. Completing the bonus
 
 # **Objectives**<br/>
 * Build a raspberry pi based program for speech recognition
